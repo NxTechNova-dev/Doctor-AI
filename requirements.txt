@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+twilio
+schedule
+openai-agents
+pyautogui
