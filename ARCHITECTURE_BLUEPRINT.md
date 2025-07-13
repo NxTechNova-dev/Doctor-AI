@@ -1,7 +1,7 @@
-# MediMate Healthcare API - Architecture Blueprint
+# NeuroNest AI Healthcare API - Architecture Blueprint
 
 ## Project Overview
-**Name**: MediMate Healthcare API  
+**Name**: NeuroNest AI Healthcare API  
 **Version**: 2.0.0  
 **Framework**: FastAPI  
 **Purpose**: Healthcare chatbot backend with AI agents and WhatsApp integration

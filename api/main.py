@@ -65,7 +65,7 @@ def send_whatsapp_message(to_phone: str, message: str):
 # Schedule Reminder Job
 def schedule_reminder(phone_number: str, med_name: str, time_str: str):
     def job():
-        msg = f"💊 Reminder from MediMate:\nIt's time to take your medicine: {med_name}."
+        msg = f"💊 Reminder from NeuroNest AI:\nIt's time to take your medicine: {med_name}."
         send_whatsapp_message(phone_number, msg)
     schedule.every().day.at(time_str).do(job)
 
@@ -274,7 +274,7 @@ class ReminderRequest(BaseModel):
 
 # --- FASTAPI APP ---
 app = FastAPI(
-    title="MediMate Healthcare API",
+    title="NeuroNest AI Healthcare API",
     description="API for healthcare agent system with WhatsApp reminders",
     version="2.0.0"
 )

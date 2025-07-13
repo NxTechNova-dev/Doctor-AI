@@ -51,7 +51,7 @@ def test_twilio_setup():
             
             # Send test message
             message = client.messages.create(
-                body="🎉 Twilio WhatsApp integration test successful! Your MediMate API is ready to send reminders.",
+                body="🎉 Twilio WhatsApp integration test successful! Your NeuroNest AI API is ready to send reminders.",
                 from_=whatsapp_number,
                 to=f"whatsapp:{test_phone}"
             )
@@ -74,7 +74,7 @@ if __name__ == "__main__":
     
     if success:
         print("\n🎉 All tests passed! Your Twilio setup is working correctly.")
-        print("💡 You can now use WhatsApp reminders in your MediMate API.")
+        print("💡 You can now use WhatsApp reminders in your NeuroNest AI API.")
     else:
         print("\n💥 Setup incomplete. Please check your credentials and try again.")
         print("📚 Refer to the setup guide for troubleshooting.") 

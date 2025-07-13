@@ -1,22 +1,33 @@
-## MediMate Healthcare API
+## NeuroNest AI Healthcare API
 
-A FastAPI-based backend service to power a healthcare chatbot system with:
+🧠 **Advanced AI-Powered Healthcare Platform**
 
-* **AI agents** for welcoming, health checks, COVID-19 info, emergency guidance, medicine reminders, diet advice, and mental health support.
-* **WhatsApp integration** via Twilio for sending scheduled medicine reminders and emergency alerts.
-* **Scheduler** for daily medicine reminders.
-* **Frontend-ready** REST endpoints for easy integration by your frontend team.
+A sophisticated FastAPI-based backend service that powers an intelligent healthcare chatbot system with:
+
+* 🤖 **8 Specialized AI Agents** - Welcome, Health Check, COVID-19, Emergency, Medicine Reminder, Diet, Mental Health, and Registration agents
+* 📱 **WhatsApp Integration** - Automated medicine reminders and emergency alerts via Twilio
+* ⏰ **Smart Scheduling** - Intelligent daily medicine reminder system
+* 🔗 **Production-Ready API** - RESTful endpoints optimized for seamless frontend integration
+* 🚀 **Vercel Deployment** - Cloud-ready with automatic scaling
+* 🔐 **Enterprise Security** - Environment-based configuration and secure API keys
 
 ---
 
 ### 📂 Repository Structure
 
 ```
-├── app.py               # Main FastAPI application
-├── agents/              # Folder containing Agent definitions and handoff logic
-├── requirements.txt     # List of dependencies (no versions)
-├── .env.example         # Sample environment variables file
-├── README.md            # Project documentation (this file)
+hackfest-3.0-backend/
+├── api/
+│   └── main.py              # Main FastAPI application with 8 AI agents
+├── pyproject.toml           # Project configuration & dependencies
+├── requirements.txt         # Python dependencies
+├── vercel.json             # Vercel deployment configuration
+├── .env.example            # Environment variables template
+├── README.md               # Project documentation
+├── ARCHITECTURE_BLUEPRINT.md # System architecture overview
+├── CHANGELOG.md            # Project change history
+├── test_twilio.py          # WhatsApp integration testing
+└── test_deployed_api.py    # Deployment verification testing
 ```
 
 ---
@@ -26,8 +37,8 @@ A FastAPI-based backend service to power a healthcare chatbot system with:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-org/medimate-backend.git
-cd medimate-backend
+git clone https://github.com/your-org/neuronest-ai-backend.git
+cd neuronest-ai-backend
 ```
 
 ### 2. Setup Environment Variables
@@ -50,7 +61,7 @@ pip install -r requirements.txt
 ### 4. Run the Application
 
 ```bash
-uvicorn app:app --host 0.0.0.0 --port 8000
+uvicorn api.main:app --host 0.0.0.0 --port 8000
 ```
 
 The API will be available at `http://localhost:8000`.
@@ -197,4 +208,32 @@ Below is a quick reference of all REST endpoints available. Your frontend team c
 
 ---
 
-*Powered by Python, FastAPI, and Gemini AI agents.*
+---
+
+## 🏆 **NeuroNest AI Features**
+
+### 🧠 **Intelligent Agent System**
+- **Context-Aware Conversations** - Each agent maintains conversation context and can hand off to specialized agents
+- **Medical Knowledge Base** - Powered by Google's Gemini AI for accurate healthcare information
+- **Safety-First Approach** - Built-in safeguards to redirect serious conditions to emergency services
+
+### 📱 **Advanced WhatsApp Integration**
+- **Automated Medicine Reminders** - Schedule personalized medication alerts
+- **Emergency Alert System** - Instant notifications via WhatsApp Web
+- **Multi-Language Support** - Ready for international deployment
+
+### 🔧 **Developer-Friendly**
+- **OpenAPI Documentation** - Interactive API docs at `/docs`
+- **Type Safety** - Full Pydantic validation for all endpoints
+- **Error Handling** - Comprehensive error responses with helpful messages
+- **CORS Enabled** - Ready for cross-origin frontend integration
+
+### 🚀 **Production Ready**
+- **Vercel Deployment** - One-click cloud deployment
+- **Environment Security** - Secure API key management
+- **Scalable Architecture** - Auto-scaling serverless functions
+- **Health Monitoring** - Built-in endpoint health checks
+
+---
+
+*Powered by Python, FastAPI, and Gemini AI - NeuroNest AI Healthcare Platform 🧠*

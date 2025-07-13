@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Test script to verify deployed MediMate API on Vercel
+Test script to verify deployed NeuroNest AI API on Vercel
 Replace YOUR_VERCEL_URL with your actual deployment URL
 """
 
@@ -37,7 +37,7 @@ def test_api_endpoint(endpoint, method="GET", data=None):
         return False
 
 def main():
-    print("🚀 Testing Deployed MediMate API on Vercel")
+    print("🚀 Testing Deployed NeuroNest AI API on Vercel")
     print("=" * 60)
     print(f"🌐 Base URL: {VERCEL_URL}")
     

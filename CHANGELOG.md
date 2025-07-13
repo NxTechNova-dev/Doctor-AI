@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the MediMate Healthcare API project will be documented in this file.
+All notable changes to the NeuroNest AI Healthcare API project will be documented in this file.
 
 ## [Unreleased]
 
@@ -11,6 +11,8 @@ All notable changes to the MediMate Healthcare API project will be documented in
 - Created `test_twilio.py` for testing Twilio WhatsApp integration
 - Created `test_deployed_api.py` for testing deployed API on Vercel
 - Added comprehensive Vercel deployment guide with CLI and dashboard methods
+- Rebranded from MediMate to NeuroNest AI across all documentation and code
+- Enhanced README with comprehensive feature overview and professional branding
 
 ### Changed
 - N/A
